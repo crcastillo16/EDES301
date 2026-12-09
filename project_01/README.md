@@ -1,7 +1,7 @@
 # EDES301
 Repository for EDES301 Work
 
-This file provides instructions for using the software as for the pulse oximeter. Below is the insturctions for operating and building the software. At the end of of the file will include a link for the Hackster.io 
+This file provides instructions for building and operating the software for the pulse oximeter. The physical build is documented on Hackster.io, and a link to that page is at the end of this file.
 
 # ------------------------------------------------
 Digital Code Instructions
