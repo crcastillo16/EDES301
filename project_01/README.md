@@ -55,4 +55,12 @@ It can be stopped by pressting ctrl + C. Re run as necessary.
 
 *NOTE*: calibration needs to only occur once. After the inital calibration value is stored, you can do what you need to. 
 
+# --------------------------------------------------
+HACKSTER.IO PAGE
+# --------------------------------------------------
+
+The physical build (parts list, schematic, build instructions, and project video) is documented on Hackster.io:
+
+https://www.hackster.io/cristian-castillo2/inclusive-pulse-oximeter-with-a-pocketbeagle-f884aa
+
 Thank you for downloading this! If you have any questions, please email crc16@gmail.com :D
