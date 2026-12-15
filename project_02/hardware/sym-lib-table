@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "inclusive_pulse_ox") (type "KiCad") (uri "C:/Users/crist/Documents/KiCad Projects/inclusive_pulse_ox.kicad_sym") (options "") (descr ""))
+	(lib (name "inclusive_pulse_ox") (type "KiCad") (uri "${KIPRJMOD}/inclusive_pulse_ox.kicad_sym") (options "") (descr ""))
 )
