@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "inclusive_pulse_ox") (type "KiCad") (uri "${KIPRJMOD}/inclusive_pulse_ox.pretty") (options "") (descr ""))
+)

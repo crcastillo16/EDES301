@@ -1,0 +1,6 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Exclude from Simulation","Exclude from Position Files","Footprint","Datasheet"
+"R1,R2","2","R","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric",""
+"U1","1","PocketBeagle","","","","","${EXCLUDE_FROM_POS_FILES}","Module:BeagleBoard_PocketBeagle","https://github.com/beagleboard/pocketbeagle/wiki/System-Reference-Manual"
+"U2","1","MAX30102","","","","","${EXCLUDE_FROM_POS_FILES}","inclusive_pulse_ox:MAX30102",""
+"U3","1","SSD1306_OLED","","","","","${EXCLUDE_FROM_POS_FILES}","inclusive_pulse_ox:SSD1306_OLED",""
+"U4","1","TCS34725_Module","","","","","${EXCLUDE_FROM_POS_FILES}","inclusive_pulse_ox:TCS34725",""
