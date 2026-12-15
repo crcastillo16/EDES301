@@ -28,7 +28,7 @@ TCS34725 measures the skin pigmentation of the patient with address 0x29
 
 - Power: 3.3 V from the PocketBeagle to all modules.
 - SDA and SCL: shared by all three modules, from the PocketBeagle I2C1 pins (as labeled in the schematic).
-- R1 and R2: 3.32 kOhm pull-ups on SDA and SCL to 3.3 V.
+- R1 and R2: 4.7 kOhm pull-ups on SDA and SCL to 3.3 V.
 - Optional interrupt lines (INT) are broken out to PocketBeagle GPIOs.
 
 ## Library components created
@@ -70,7 +70,7 @@ See `bom.csv` for the full list (designator, manufacturer / MPN, quantity, descr
 | U2 | MAX30102 pulse oximeter module | Analog Devices | responsible for biometrics | 1 |
 | U3 | SSD1306 128x64 I2C OLED module (B011) | Hosyond | Displays pulse, oxygen value raw, and corrected oxygen value | 1 |
 | U4 | TCS34725 RGB color sensor module | Adafruit | Reads skin pigment of subject | 1 |
-| R1, R2 | 3.32 kOhm 1% resistor, 0603 (RMCF0603FT3K32) | Stackpole Electronics | Used in the case of parts requiring a pull-up resistor | 2 |
+| R1, R2 | 4.7 kOhm 1% resistor, 0603 (RMCF0603FT4K70) | Stackpole Electronics | Used in the case of parts requiring a pull-up resistor | 2 |
 
 ## How to open
 
