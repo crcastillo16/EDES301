@@ -1,6 +1,6 @@
 Designator,Manufacturer / MPN,Quantity,Description
-U1,BeagleBoard.org / TBD (confirm PocketBeagle MPN),1,"PocketBeagle single-board computer, ARM Cortex-A8 1 GHz, 512 MB RAM"
+U1,BeagleBoard.org / 102110780,1,"PocketBeagle single-board computer, ARM Cortex-A8 1 GHz, 512 MB RAM"
 U2,Analog Devices / MAX30102EFD+T,1,MAX30102 pulse oximeter and heart-rate sensor module (SpO2 and pulse)
 U3,Hosyond / B011,1,SSD1306 128x64 I2C OLED display module
 U4,Adafruit / 1334,1,TCS34725 RGB color sensor module (skin pigmentation)
-"R1,R2",Various / TBD (generic 4.7k 0603 1%),2,"4.7 kOhm 0603 resistor, I2C pull-up on SCL and SDA"
+"R1,R2",Stackpole Electronics / RMCF0603FT3K32,2,"3.32 kOhm 1% 0603 resistor, I2C pull-up on SCL and SDA"
