@@ -64,13 +64,13 @@ project_02/
 
 See `bom.csv` for the full list (designator, manufacturer / MPN, quantity, description).
 
-| Designator | Description | Manufacturer | MPN | Qty |
+| Designator | Part Name | Manufacturer | Description | Qty |
 |---|---|---|---|---|
 | U1 | PocketBeagle | BeagleBoard.org | Main single computer for module | 1 |
 | U2 | MAX30102 pulse oximeter module | Analog Devices | responsible for biometrics | 1 |
 | U3 | SSD1306 128x64 I2C OLED module | Amazon | Displays pulse, oxygen value raw, and corrected oxygen value | 1 |
 | U4 | TCS34725 RGB color sensor module | Adafruit | Reads skin pigment of subject | 1 |
-| R1, R2 | 4.7 kOhm resistor, 0603 | Used in the case of parts requiring a pull-up resistor | 2 |
+| R1, R2 | 4.7 kOhm resistor, 0603 | Various | Used in the case of parts requiring a pull-up resistor | 2 |
 
 ## How to open
 
