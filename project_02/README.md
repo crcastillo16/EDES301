@@ -88,8 +88,7 @@ This project was designed by Cristian Castillo for EDES301. The KiCad design fil
 
 Claude (Anthropic, model Claude Sonnet 5.5) assisted as a co-author throughout the project:
 - Explained the KiCad workflow and answered questions as the design was built.
-- Created the mechanical block diagram draft and the board placement diagram.
-- Helped draft the README and bill of materials.
+- Helped upload the README and bill of materials.
 - Pushed the files Cristian provided to this GitHub repository (organizing them into `docs`, `hardware` and `MFG`) and made the commits. Those commits carry a `Co-Authored-By: Claude` trailer. One change was made to the project files: the symbol library path in `hardware/sym-lib-table` was changed from an absolute Windows path to `${KIPRJMOD}` so the project opens on any computer.
 
 All design decisions and the final files were reviewed and provided by Cristian.
